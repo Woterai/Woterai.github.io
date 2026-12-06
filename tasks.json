@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "爬取爱奇艺电影数据并分析",
-  "updatedAt": "2026-12-01T09:25:00+08:00",
+  "updatedAt": "2026-12-06T18:45:12+08:00",
   "checked": {
     "0-0": true,
     "0-1": true,
@@ -44,6 +44,17 @@
     "9-2": true,
     "9-3": true,
     "7-3": true,
-    "7-4": true
+    "7-4": true,
+    "7-0": true,
+    "7-1": true,
+    "7-2": true,
+    "8-0": true,
+    "8-1": true,
+    "8-2": true,
+    "8-3": true,
+    "8-4": true,
+    "11-2": true,
+    "12-3": true,
+    "13-1": true
   }
 }
